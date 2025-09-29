@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+pinecone-client
+sentence-transformers
+pypdf2
+python-multipart
+pydantic
